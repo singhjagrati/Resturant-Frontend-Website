@@ -1,3 +1,22 @@
-"publishConfig": { "registry": "https://npm.pkg.github.com/" }
-npm login--registry = https: //npm.pkg.github.com/
-    npm publish
+{
+  "name": "restaurant-frontend-website",
+  "version": "1.0.0",
+  "description": "Frontend for restaurant website",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite"
+  },
+  "author": "Jagrati Singh",
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^4.0.0"
+  }
+}
